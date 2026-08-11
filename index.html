@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>
+Happy Birthday Sulthan 💜
+</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+</head>
+
+<body>
+
+<div class="bg-glow"></div>
+
+<!-- PASSWORD -->
+
+<section id="passwordScreen" class="scene active">
+
+<div class="password-wrapper">
+
+<!-- LEFT PHOTO -->
+
+<div class="left-photo">
+
+<div class="photo-polaroid">
+
+<img src="Photo1.jpeg" alt="Brother">
+
+<p>
+Happy Birthday 💜❤️
+</p>
+
+</div>
+
+</div>
+
+<!-- RIGHT PASSWORD -->
+
+<div class="password-card">
+
+<h2>
+Happy Birthday Sulthan 💜
+</h2>
+
+<p>
+Enter Password
+</p>
+
+<div class="dots">
+
+<span></span>
+<span></span>
+<span></span>
+<span></span>
+<span></span>
+<span></span>
+<span></span>
+<span></span>
+
+</div>
+
+<div class="keypad">
+
+<button onclick="press('1')">1</button>
+<button onclick="press('2')">2</button>
+<button oncli
+ck="press('3')">3</button>
+
+<button onclick="press('4')">4</button>
+<button onclick="press('5')">5</button>
+<button onclick="press('6')">6</button>
+
+<button onclick="press('7')">7</button>
+<button onclick="press('8')">8</button>
+<button onclick="press('9')">9</button>
+
+<button class="zero"
+onclick="press('0')">
+
+0
+
+</button>
+
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- DATE -->
+
+<section id="dateScreen" class="scene">
+
+<div class="date-box">
+
+<h1>
+12 • 08 • 2026
+</h1>
+
+<p>
+A Very Special Day 💜
+</p>
+
+</div>
+
+</section>
+
+<!-- LOADING -->
+
+<section id="loadingScreen" class="scene">
+
+<div class="loading-content">
+
+<div class="cake-loader">
+🎂
+</div>
+
+<h2>
+Preparing Memories...
+</h2>
+
+<div class="loader">
+
+<div class="loader-fill"></div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- ENVELOPE -->
+
+<section id="envelopeScreen" class="scene">
+
+<div class="envelope-page">
+
+<h1>
+Happy Birthday Brother ❤️
+</h1>
+
+<div class="envelope"
+onclick="openEnvelope()">
+
+<div class="letter">
+
+<h3>
+Dear Sulthan 💜
+</h3>
+
+<p>
+A special surprise
+is w
+aiting for you.
+</p>
+
+</div>
+
+<div class="back"></div>
+
+<div class="flap"></div>
+
+<div class="seal">
+💛
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- PHOTO SCREEN -->
+
+<section id="photoScreen" class="scene">
+
+<img src="Photo3.png"
+class="hero-photo">
+
+<div class="overlay"></div>
+
+<div class="floating-text">
+
+<h1>
+Best Brother 💜
+</h1>
+
+<h2>
+My Hero ✨
+</h2>
+
+<h3>
+My Inspiration 🌟
+</h3>
+<p id="dada">Happiest Birthday Sulthan 💜
+
+You mean the whole world to me.
+I honestly don’t know what I would do without you in my life. You are not just my brother… you are my comfort place, my strength, my happiness, and my biggest support. Every moment with you becomes special and every memory with you stays forever in my heart.
+
+No matter how much we fight, laugh, tease, or annoy each other, one thing will never change — my love for you. Without you, I feel incomplete. You are one of the most important reasons behind my smile and happiness. I’m truly lucky and blessed to have a brother like you, Sulthan 💜
+
+Thank you for always p
+rotecting me, supporting me, understanding me, and standing beside me in every situation. You always make life brighter just by being in it. I may not say this often, but you really mean a lot to me more than words can explain.
+
+I pray that your life is always filled with happiness, success, peace, good health, endless smiles, and all the love you deserve. May all your dreams come true and may this year bring you beautiful memories and unforgettable moments ✨
+
+Once again…
+
+Happiest Birthday Me..... 💜
+Love you forever 😘🤗
+</p>
+
+</div>
+
+<button
+class="next-btn"
+onclick="showGreeting()">
+
+Read Message 💌
+
+</button>
+
+</section>
+
+<!-- GREETING -->
+
+<section id="greetingScreen" class="scene">
+
+<div class="greeting-layout">
+
+<div class="left-message">
+
+<h1>
+Happy Birthday Sulthan 💜
+</h1>
+
+<p id="messageText"></p>
+
+</div>
+
+<div class="right-photos">
+
+<div class="photo-card p1">
+<img src="WE1.png">
+</div>
+
+<div class="photo-card p2">
+<img src="WE2.jpg">
+</div>
+
+<div class="photo-car
+d p3">
+<img src="WE3.png">
+</div>
+
+</div>
+<button onclick="nextPhoto()">
+     📸
+</button>
+
+</div>
+
+<button
+class="celebrate-btn"
+onclick="showCountdown()">
+
+Celebrate 🎂
+
+</button>
+
+</section>
+
+<!-- COUNTDOWN -->
+
+<section id="countScreen" class="scene">
+
+<div class="count-box">
+
+<h1 id="countNumber">
+3
+</h1>
+
+<p>
+Get Ready...
+</p>
+
+</div>
+
+</section>
+
+<!-- CAKE -->
+
+<section id="cakeScreen" class="scene">
+
+<div class="big-cake">
+
+🎂
+
+<div class="candle">
+🕯️
+</div>
+
+</div>
+
+<h2>
+Tap The Cake 🎂
+</h2>
+
+</section>
+
+<!-- FINAL -->
+
+<section id="finalScreen" class="scene">
+
+<h1 class="final-title">
+HAPPY BIRTHDAY
+</h1>
+
+<h2>
+Sulthan ❤️
+</h2>
+
+<h3>
+12 • 08 • 2010
+</h3>
+
+<p>
+
+Brother By Chance 💜
+
+<br><br>
+
+Best Friend By Choice ❤️
+
+</p>
+
+<div id="effects"></div>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
+
